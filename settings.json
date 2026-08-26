@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "SchoolSmpNoob.aternos.me",
-    "port": 22629,
+    "ip": "schoolsmpnoob.mcsh.io",
+    "port": 25565,
     "version": "1.20.1",
     "try-creative": false
   },
