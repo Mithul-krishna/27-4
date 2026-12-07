@@ -7,7 +7,7 @@
   },
   "server": {
     "ip": "peaksmp.play.hosting",
-    "port": 62880,
+    "port": 25968
     "version": "1.20.1",
     "try-creative": false
   },
