@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "peaksmp.seedloaf.gg",
-    "port": 49213,
+    "ip": "peaksmp.play.hosting",
+    "port": 62880,
     "version": "1.20.1",
     "try-creative": false
   },
