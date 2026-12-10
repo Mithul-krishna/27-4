@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "MesokuSamaBOT",
+    "username": "MesokuBOT",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "peaksmp.play.hosting",
-    "port": 25968
+    "ip": "peaksmp.asrv.qzz.io",
+    "port": 25565
     "version": "1.20.1",
     "try-creative": false
   },
@@ -20,7 +20,7 @@
   "utils": {
     "auto-auth": {
       "enabled": true,
-      "password": "SoloPlayz"
+      "password": "<ValanSama>"
     },
     "anti-afk": {
       "enabled": true,
@@ -31,9 +31,9 @@
       "repeat": true,
       "repeat-delay": 120,
       "messages": [
-        "I'm a bot stay in for 24/7",
-        "im a bot",
-        "24/4"
+        "24/7",
+        ".",
+        "."
       ]
     },
     "chat-log": true,
